@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Activity2</string>
+    <string name="complaint_app_title">Complaint Registration App</string>
+    <string name="no_complaints">No complaints found.</string>
+    <string name="add_complaint">Add Complaint</string>
+    <string name="student_name">Student Name</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="complaint_title">Complaint Title</string>
+    <string name="category">Category</string>
+    <string name="priority">Priority</string>
+    <string name="complaint_description">Complaint Description</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="back_to_list">Back to List</string>
+    <string name="status_pending">Status: Pending</string>
+    <string name="student_info">Student Information</string>
+    <string name="complaint_info">Complaint Information</string>
+    <string name="description_label">Description</string>
+</resources>
